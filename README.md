@@ -2,7 +2,12 @@
 <h3 align="center">IT undergraduate building local agentic AI & full-stack systems from India 🇮🇳</h3>
 
 <p align="center">
-  <a href="https://vickyscorpz.github.io/Portfolio" target="_blank"><strong>👉 Visit My Portfolio</strong></a>
+  <a href="https://vickyscorpz.github.io/Portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/👉%20Visit%20My%20Interactive%20Portfolio-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit My Interactive Portfolio" />
+  </a>
+  <a href="https://growfarmverti.web.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🌱%20GrowFarmVerti%20Live%20App-059669?style=for-the-badge&logo=firebase&logoColor=white" alt="GrowFarmVerti Live App" />
+  </a>
 </p>
 
 <p align="center">
@@ -106,7 +111,11 @@
 
 ---
 
-### 🔗 Portfolio
-> 🌍 Visit: [vickyscorpz.github.io/portfolio](https://vickyscorpz.github.io/portfolio)
+### 🔗 Interactive Portfolio
+> 🌍 **Visit:** [vickyscorpz.github.io/Portfolio](https://vickyscorpz.github.io/Portfolio/) · 💻 **Repo:** [Vickyscorpz/Portfolio](https://github.com/Vickyscorpz/Portfolio)
+
+- 🤖 **Jarvis Agentic Terminal (`Ctrl+K`)** — Query my experience, skills, certifications, and projects interactively
+- 🌱 **Live GrowFarmVerti IoT Showcase** — Switch crop telemetry presets (`Lettuce`, `Basil`, `Tomato`, `Spinach`, `Microgreens`) and view the 1st-place hardware prototype alongside [growfarmverti.web.app](https://growfarmverti.web.app/)
+- 🚀 **Filterable Builds** — Filter across AI & Agents, IoT & Hardware, and Full-Stack projects
 
 > 🔥 Keep building. Keep shipping. Keep shining.
